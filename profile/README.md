@@ -50,7 +50,6 @@
 ## Public Repositories
 
 - **[papliba/community](https://github.com/papliba/community)** — Community Discussions, Q&A, workflow presets, feature ideas, and release announcements.
-- **[papliba/t3-themes](https://github.com/papliba/t3-themes)** — Shared T3 Code themes curated by Papliba.
 
 ## Security & Contact
 
