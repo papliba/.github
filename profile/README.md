@@ -15,6 +15,7 @@
 [![Releases](https://img.shields.io/badge/Workbench-v0.5.0-0F5A45?style=flat-square)](https://papliba.com/releases/)
 [![Enterprise](https://img.shields.io/badge/Enterprise-Self--Hosted-111827?style=flat-square)](https://papliba.com/enterprise/)
 [![Community](https://img.shields.io/badge/Community-Discussions-2563EB?style=flat-square)](https://github.com/orgs/papliba/discussions)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Papliba-0A66C2?style=flat-square)](https://www.linkedin.com/company/papliba-workbench/)
 
 ---
 
@@ -36,6 +37,7 @@
 | Releases & Checksums | [papliba.com/releases/](https://papliba.com/releases/) |
 | Enterprise & 30-Day Pilots | [papliba.com/enterprise/](https://papliba.com/enterprise/) |
 | Community Discussions & Q&A | [github.com/orgs/papliba/discussions](https://github.com/orgs/papliba/discussions) |
+| LinkedIn | [linkedin.com/company/papliba-workbench](https://www.linkedin.com/company/papliba-workbench/) |
 | Privacy & GDPR Notice | [papliba.com/privacy/](https://papliba.com/privacy/) |
 
 ## Public Repositories
