@@ -17,6 +17,7 @@
 [![Community](https://img.shields.io/badge/Community-Discussions-2563EB?style=flat-square)](https://github.com/orgs/papliba/discussions)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Papliba-0A66C2?style=flat-square)](https://www.linkedin.com/company/papliba-workbench/)
 [![X](https://img.shields.io/badge/X-%40paplibadev-111827?style=flat-square)](https://x.com/paplibadev)
+[![Bluesky](https://img.shields.io/badge/Bluesky-%40papliba.com-0285FF?style=flat-square)](https://bsky.app/profile/papliba.com)
 
 ---
 
@@ -40,6 +41,7 @@
 | Community Discussions & Q&A | [github.com/orgs/papliba/discussions](https://github.com/orgs/papliba/discussions) |
 | LinkedIn | [linkedin.com/company/papliba-workbench](https://www.linkedin.com/company/papliba-workbench/) |
 | X (Twitter) | [@paplibadev](https://x.com/paplibadev) |
+| Bluesky | [@papliba.com](https://bsky.app/profile/papliba.com) |
 | YouTube | [@papliba](https://www.youtube.com/@papliba) |
 | Privacy & GDPR Notice | [papliba.com/privacy/](https://papliba.com/privacy/) |
 
