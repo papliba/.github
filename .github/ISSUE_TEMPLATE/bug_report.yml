@@ -1,0 +1,38 @@
+name: Bug Report
+description: Report a reproducible bug in Papliba Workbench or a public Papliba repository.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! **Never paste API tokens, secrets, or private company data.**
+        For security vulnerabilities, email `security@papliba.com` instead.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and what you expected to happen.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "e.g., Papliba Workbench v0.5.0, macOS 15 / Windows 11, VS Code 1.99 / Copilot / Codex"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized logs or workbench.yaml (optional)
+      render: yaml
