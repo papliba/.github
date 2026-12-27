@@ -16,6 +16,7 @@
 [![Enterprise](https://img.shields.io/badge/Enterprise-Self--Hosted-111827?style=flat-square)](https://papliba.com/enterprise/)
 [![Community](https://img.shields.io/badge/Community-Discussions-2563EB?style=flat-square)](https://github.com/orgs/papliba/discussions)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Papliba-0A66C2?style=flat-square)](https://www.linkedin.com/company/papliba-workbench/)
+[![X](https://img.shields.io/badge/X-%40paplibadev-111827?style=flat-square)](https://x.com/paplibadev)
 
 ---
 
@@ -38,6 +39,8 @@
 | Enterprise & 30-Day Pilots | [papliba.com/enterprise/](https://papliba.com/enterprise/) |
 | Community Discussions & Q&A | [github.com/orgs/papliba/discussions](https://github.com/orgs/papliba/discussions) |
 | LinkedIn | [linkedin.com/company/papliba-workbench](https://www.linkedin.com/company/papliba-workbench/) |
+| X (Twitter) | [@paplibadev](https://x.com/paplibadev) |
+| YouTube | [@papliba](https://www.youtube.com/@papliba) |
 | Privacy & GDPR Notice | [papliba.com/privacy/](https://papliba.com/privacy/) |
 
 ## Public Repositories
