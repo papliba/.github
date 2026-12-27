@@ -15,6 +15,7 @@
 [![Releases](https://img.shields.io/badge/Workbench-v0.5.0-0F5A45?style=flat-square)](https://papliba.com/releases/)
 [![Enterprise](https://img.shields.io/badge/Enterprise-Self--Hosted-111827?style=flat-square)](https://papliba.com/enterprise/)
 [![Community](https://img.shields.io/badge/Community-Discussions-2563EB?style=flat-square)](https://github.com/orgs/papliba/discussions)
+[![Discord](https://img.shields.io/badge/Discord-Papliba%20Workbench-5865F2?style=flat-square)](https://discord.gg/NQWrKtW8Ew)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Papliba-0A66C2?style=flat-square)](https://www.linkedin.com/company/papliba-workbench/)
 [![X](https://img.shields.io/badge/X-%40paplibadev-111827?style=flat-square)](https://x.com/paplibadev)
 [![Bluesky](https://img.shields.io/badge/Bluesky-%40papliba.com-0285FF?style=flat-square)](https://bsky.app/profile/papliba.com)
@@ -39,6 +40,7 @@
 | Releases & Checksums | [papliba.com/releases/](https://papliba.com/releases/) |
 | Enterprise & 30-Day Pilots | [papliba.com/enterprise/](https://papliba.com/enterprise/) |
 | Community Discussions & Q&A | [github.com/orgs/papliba/discussions](https://github.com/orgs/papliba/discussions) |
+| Discord Community | [discord.gg/NQWrKtW8Ew](https://discord.gg/NQWrKtW8Ew) |
 | LinkedIn | [linkedin.com/company/papliba-workbench](https://www.linkedin.com/company/papliba-workbench/) |
 | X (Twitter) | [@paplibadev](https://x.com/paplibadev) |
 | Bluesky | [@papliba.com](https://bsky.app/profile/papliba.com) |
