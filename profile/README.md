@@ -8,27 +8,29 @@
   </a>
 </p>
 
-**Local-first AI workflow engineering & self-hosted enterprise governance — built in Helsinki, Finland.**
+**Pure unified AI workflow Web App (local or self-hosted) & Enterprise governance — built in Helsinki, Finland.**
 
 [![Website](https://img.shields.io/badge/Website-papliba.com-059669?style=flat-square)](https://papliba.com/)
 [![Docs](https://img.shields.io/badge/Docs-papliba.com%2Fdocs-1F2937?style=flat-square)](https://papliba.com/docs/)
-[![Releases](https://img.shields.io/badge/Workbench-v0.5.0-0F5A45?style=flat-square)](https://papliba.com/releases/)
+[![Releases](https://img.shields.io/badge/Workbench-v0.6.0-0F5A45?style=flat-square)](https://papliba.com/releases/)
 [![Enterprise](https://img.shields.io/badge/Enterprise-Self--Hosted-111827?style=flat-square)](https://papliba.com/enterprise/)
 [![Community](https://img.shields.io/badge/Community-Discussions-2563EB?style=flat-square)](https://github.com/orgs/papliba/discussions)
 [![Discord](https://img.shields.io/badge/Discord-Papliba%20Workbench-5865F2?style=flat-square)](https://discord.gg/NQWrKtW8Ew)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Papliba-0A66C2?style=flat-square)](https://www.linkedin.com/company/papliba-workbench/)
 [![X](https://img.shields.io/badge/X-%40paplibadev-111827?style=flat-square)](https://x.com/paplibadev)
 [![Bluesky](https://img.shields.io/badge/Bluesky-%40papliba.com-0285FF?style=flat-square)](https://bsky.app/profile/papliba.com)
+[![YouTube](https://img.shields.io/badge/YouTube-%40papliba-FF0000?style=flat-square)](https://www.youtube.com/@papliba)
 
 ---
 
-## Flagship Product: [Papliba Workbench](https://papliba.com/)
+## Flagship Product: [Papliba Workbench v0.6.0](https://papliba.com/)
 
-**Papliba Workbench** turns repo-defined `workbench.yaml` files into interactive AI workflow boards, multi-CLI local AI runners, Jira / ServiceNow / Confluence filter actions, and a live 2-way Visual + Code YAML editor across **28 developer tools** — with zero runtime dependencies and zero cloud lock-in.
+**Papliba Workbench** is a **pure unified AI workflow Web App** that turns repo-defined `workbench.yaml` files into visual multi-stage DAGs, horizontal swimlanes, scheduled multi-repo automations, **Jira / ServiceNow / Confluence / Azure Resource Graph** filter actions, and a live 2-way **Visual | Split | Code** YAML editor — with minimal runtime dependencies (`yaml` & `zod` in Standard; `jose`, `pg`, `yaml`, `zod` in Enterprise) and zero telemetry or cloud lock-in.
 
-- **28 Developer Tools:** Native **VS Code & 10 forks** (Cursor, Windsurf, Devin Desktop, AWS Kiro, Trae, VSCodium, Positron, Void, PearAI), **GitHub Copilot Canvas & CLI**, and universal zero-dependency **MCP + inline MCP Apps** for **OpenAI Codex**, **Google Antigravity**, **Claude Desktop**, **Claude Code**, **T3 Code**, **Zed**, **OpenCode**, **Gemini CLI**, **JetBrains / Junie**, **Continue.dev**, and **Block Goose**.
-- **Local Solo Mode (Free):** Runs 100% on `127.0.0.1` with a 256-bit per-instance token, local `0600` / VS Code `SecretStorage` & Azure Key Vault secret stages, 537 offline VS Code themes, and zero login or telemetry.
-- **Self-Hosted Enterprise Control Plane:** Fail-closed `enterprise.json` mode with **Microsoft Entra ID** OIDC PKCE + Hybrid App Roles & Security Groups, **Two-Layer 6-Role RBAC**, server-enforced approval gates with Separation of Duties & SHA-256 `workbench.yaml` pinning, **SCIM 2.0** instant deprovisioning, **Remote MCP OAuth 2.1 (`RFC 9728`)**, AES-256-GCM encrypted team secrets, immutable hash-chained PostgreSQL audit logs, and Web Admin Console (`/admin`).
+- **One Unified Web App (Local or Self-Hosted):** Start locally on `http://127.0.0.1:4321` with `npx papliba-workbench --open` (Standard, Free) or deploy self-hosted behind TLS via CLI (`--host` / `--public-origin`), multi-arch **Docker**, **Docker Compose**, or **Kubernetes Helm**.
+- **7 Direct Local AI CLIs + Multi-Cloud AI Runners:** Dispatch workflow stages locally through your installed AI CLIs — **Antigravity**, **OpenAI Codex**, **Claude Code**, **GitHub Copilot CLI**, **T3 Code / Sunny Code**, **Gemini CLI**, and **OpenCode** — using your existing sign-in with zero API keys, or execute governed multi-cloud AI targets (**Azure AI Foundry**, **AWS Bedrock**, **Google Cloud Vertex AI**, **Databricks**, **Snowflake Cortex**, **OCI Generative AI**, **Cloudflare Workers AI**, plus **hosted / remote HTTPS gateways**).
+- **Standard Edition (Free):** Zero login and zero telemetry. Runs on `127.0.0.1:4321` with a 256-bit per-instance `X-Workbench-Token`, strict `Host`/`Origin`/CSP guards, local `0600` credentials / environment variables / Azure Key Vault secret stages, multi-repo workspace switcher, global Automations drawer, 1-click workflow presets, and **12 built-in themes + 537 offline editor color themes**.
+- **Self-Hosted Enterprise Edition (`/` + `/admin`):** Deploy with PostgreSQL 16+ via Docker Compose or Kubernetes Helm. Adds **Microsoft Entra ID** & generic **OIDC PKCE** SSO, Hybrid App Roles & Security Groups, **Two-Layer 6-Role RBAC**, server-enforced approval gates with Separation of Duties & SHA-256 `workbench.yaml` pinning, **SCIM 2.0** instant deprovisioning, AES-256-GCM encrypted team secrets, multi-cloud proxy/egress/CIDR governance, immutable hash-chained audit logs, and offline Ed25519 licensing.
 
 ## Quick Links
 
@@ -36,7 +38,7 @@
 | --- | --- |
 | Product & Downloads | [papliba.com](https://papliba.com/) |
 | Documentation | [papliba.com/docs/](https://papliba.com/docs/) |
-| Setup Guide (30 platforms) | [papliba.com/workbench/](https://papliba.com/workbench/) |
+| Setup & Self-Hosting Guide | [papliba.com/workbench/](https://papliba.com/workbench/) |
 | Releases & Checksums | [papliba.com/releases/](https://papliba.com/releases/) |
 | Enterprise & 30-Day Pilots | [papliba.com/enterprise/](https://papliba.com/enterprise/) |
 | Community Discussions & Q&A | [github.com/orgs/papliba/discussions](https://github.com/orgs/papliba/discussions) |

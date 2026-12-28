@@ -1,5 +1,5 @@
 name: Feature Request
-description: Suggest a capability, workflow preset, or tool integration for Papliba Workbench.
+description: Suggest a capability, workflow preset, AI runner, connector, or Enterprise control for Papliba Workbench.
 labels: ["enhancement"]
 body:
   - type: textarea
@@ -13,6 +13,6 @@ body:
     id: solution
     attributes:
       label: Proposed behavior
-      description: How would you like this to work?
+      description: How would you like this to work in workbench.yaml, the unified Web App, CLI/Docker/Helm, or Enterprise Server?
     validations:
       required: true

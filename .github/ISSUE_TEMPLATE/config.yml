@@ -5,7 +5,7 @@ contact_links:
     about: Ask setup questions, share workbench.yaml workflows, or propose ideas.
   - name: Papliba Workbench Documentation
     url: https://papliba.com/docs/
-    about: Read guides for workbench.yaml, 28 developer tools, filters, secrets, and Enterprise RBAC.
+    about: Read guides for the unified Web App, workbench.yaml, local & cloud AI runners, filters, secrets, and Enterprise RBAC.
   - name: Report a Security Vulnerability
     url: https://github.com/papliba/.github/blob/main/SECURITY.md
     about: Please report security issues privately to security@papliba.com — never in public issues.

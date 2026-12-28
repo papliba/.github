@@ -18,7 +18,8 @@ body:
     id: environment
     attributes:
       label: Environment
-      placeholder: "e.g., Papliba Workbench v0.5.0, macOS 15 / Windows 11, VS Code 1.99 / Copilot / Codex"
+      description: Papliba Workbench version, OS, browser, deployment mode (Local npx / Self-Hosted Docker / Enterprise Helm), and AI runner.
+      placeholder: "e.g., Papliba Workbench v0.6.0, macOS 15 / Windows 11 / Docker, Chrome, Local Web App, Claude Code / Codex / Azure AI Foundry"
     validations:
       required: true
   - type: textarea
